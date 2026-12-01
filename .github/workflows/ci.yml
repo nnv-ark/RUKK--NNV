@@ -28,4 +28,10 @@ jobs:
       # Appið sjálft (m.a. RUKKApp.swift) er utan SwiftPM-marksins —
       # það byggist því sérstaklega svo villur þar komi ekki óvart í Archive.
       - name: Build the app target
-        run: xcodebuild -project RUKK.xcodeproj -scheme RUKK -destination 'platform=macOS' build CODE_SIGNING_ALLOWED=NO
+        run: xcodebuild -project RUKK.xcodeproj -scheme RUKK -destination 'platform=macOS' -derivedDataPath build/dd build CODE_SIGNING_ALLOWED=NO
+
+      # Þýðandinn skráir alla viðmótsstrengi (.stringsdata); hver þeirra þarf
+      # enska þýðingu í App/Localizable.xcstrings. Þekkt göt eru í
+      # scripts/untranslated-baseline.json og sá listi má aðeins styttast.
+      - name: Check English translations
+        run: scripts/check-translations.py build/dd
