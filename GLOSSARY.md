@@ -31,6 +31,28 @@ samtölum. Skilgreiningar eingöngu — útfærslan býr í kóðanum.
 | **Móttaka** | `ExpenseIntake` | Sameiginlegt inngangshlið kvittana, hvort sem þær koma beint eða í pósti. |
 | **Rafrænn reikningur** | `UBLInvoiceExporter` | UBL 2.1 / PEPPOL BIS 3.0 / TS-136 XML. |
 
+## Á ensku
+
+Enska viðmótið (`App/Localizable.xcstrings`) notar þessi heiti. Haltu þeim
+föstum; nýir strengir fylgja þeim.
+
+| Hugtak | Enska |
+|---|---|
+| Reikningur | Invoice |
+| Tilboð | Estimate |
+| Kreditreikningur | Credit note |
+| Viðskiptavinur | Customer |
+| Kostnaður / kostnaðarfærsla | Expense |
+| Kvittun | Receipt |
+| Búið að yfirfara | Reviewed |
+| Póstvakt | Mail watch |
+| VSK-yfirlit | VAT summary |
+| Útskattur / Innskattur | Output VAT / Input VAT |
+| Kennitala | National ID |
+| Rafrænn reikningur | E-invoice |
+
+Eiginnöfn (FELAG, VSKIL, BLIZZ, RUKK, Bill To Book, Skatturinn) eru ekki þýdd.
+
 ## Athugasemd
 
 `AppSettings` heitir „Fyrirtæki“ í öllu viðmóti og samtölum. Nafnið í kóðanum er
