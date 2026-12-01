@@ -357,7 +357,7 @@
 			);
 			mainGroup = 1000000000000000000000D0;
 			packageReferences = (
-				40000000000000000000F1A4 /* FyrirtaekiKit */,
+				40000000000000000000F1A4 /* XCRemoteSwiftPackageReference "FyrirtaekiKit" */,
 			);
 			productRefGroup = 1000000000000000000000D1 /* Products */;
 			projectDirPath = "";
@@ -627,17 +627,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-/* Begin XCLocalSwiftPackageReference section */
-		40000000000000000000F1A4 /* FyrirtaekiKit */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../FELAG/FyrirtaekiKit";
+/* Begin XCRemoteSwiftPackageReference section */
+		40000000000000000000F1A4 /* XCRemoteSwiftPackageReference "FyrirtaekiKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nnv-ark/FyrirtaekiKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		40000000000000000000F1A3 /* FyrirtaekiKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 40000000000000000000F1A4 /* FyrirtaekiKit */;
+			package = 40000000000000000000F1A4 /* XCRemoteSwiftPackageReference "FyrirtaekiKit" */;
 			productName = FyrirtaekiKit;
 		};
 /* End XCSwiftPackageProductDependency section */

@@ -595,11 +595,27 @@ private struct InvoiceToolbar: ToolbarContent {
     }
 
     var body: some ToolbarContent {
-        ToolbarItemGroup(placement: .primaryAction) {
-            Toggle(isOn: $isShowingPreview) {
-                Label("Forskoðun", systemImage: "eye")
+        // Útlit spjaldsins: aðeins form | form + forsýn. Eigið hylki, aðskilið frá
+        // aðgerðunum — á macOS 26+ verður hvor hópur að sínu glerhylki.
+        ToolbarItem(placement: .primaryAction) {
+            Picker("Uppsetning spjalds", selection: $isShowingPreview) {
+                Label("Aðeins form", systemImage: "rectangle")
+                    .tag(false)
+                    .help("Aðeins form")
+                Label("Form og forsýn", systemImage: "rectangle.righthalf.inset.filled")
+                    .tag(true)
+                    .help("Form og forsýn")
             }
+            .pickerStyle(.segmented)
+            .labelStyle(.iconOnly)
+            .help("Sýna forsýn reikningsins við hlið formsins")
+        }
 
+        if #available(macOS 26, *) {
+            ToolbarSpacer(.fixed, placement: .primaryAction)
+        }
+
+        ToolbarItemGroup(placement: .primaryAction) {
             if invoice.isOverdue {
                 Button {
                     PDFRenderer.emailReminder(invoice: invoice, settings: settings)
