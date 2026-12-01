@@ -110,6 +110,9 @@ struct ContentView: View {
         }
         .buttonStyle(.plain)
         .help(heiti)
+        // Án þessa les VoiceOver nafn SF-táknsins („Card“, „Append“).
+        .accessibilityLabel(Text(heiti))
+        .accessibilityAddTraits(selection == item ? .isSelected : [])
     }
 
     var body: some View {
