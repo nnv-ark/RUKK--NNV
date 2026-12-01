@@ -89,11 +89,13 @@ struct ContentView: View {
             stripButton(.contacts, takn: "person.2", heiti: String(localized: "Viðskiptavinir"))
             Spacer()
         }
-        .padding(.top, 14)
+        // Fljótandi pilla, inndregin frá gluggajöðrum — sama form og í VSKIL.
+        .padding(.horizontal, 7)
+        .padding(.vertical, 10)
+        .frame(width: 52)
+        .glassSurface(in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .padding(.vertical, 14)
         .padding(.horizontal, 8)
-        .frame(width: 56)
-        .background(.bar)
-        .overlay(alignment: .trailing) { Divider() }
     }
 
     private func stripButton(_ item: SidebarItem, takn: String, heiti: String) -> some View {
@@ -101,9 +103,9 @@ struct ContentView: View {
             Image(systemName: takn)
                 .font(.system(size: 17))
                 .foregroundStyle(selection == item ? Color.primary : Color.secondary)
-                .frame(width: 40, height: 36)
+                .frame(width: 38, height: 38)
                 .background(
-                    RoundedRectangle(cornerRadius: 8)
+                    RoundedRectangle(cornerRadius: 10, style: .continuous)
                         .fill(Color.primary.opacity(selection == item ? 0.12 : 0))
                 )
                 .contentShape(Rectangle())
@@ -443,6 +445,19 @@ struct ContentView: View {
     /// Native fyrirtækjaval efst í hliðarstiku — popup með haki á virku fyrirtæki.
     /// Lógóið er FYRIR UTAN Menu-ið; macOS Menu-merkimiði virðir ekki stærð á mynd.
     private var companySwitcher: some View {
+        HStack(spacing: 0) {
+            companySwitcherCapsule
+            Spacer(minLength: 0)
+        }
+        // Breiðröðin fyllir dálkinn áður en `.barHeader` leggur flöt og
+        // skilrönd undir — annars verður röndin ekki lengri en textinn.
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .barHeader(horizontal: 12, vertical: 8)
+    }
+
+    /// Merki + nafn + ör saman í einu hylki: gler á macOS 26+, óbreytt
+    /// (enginn flötur) á eldri kerfum.
+    private var companySwitcherCapsule: some View {
         HStack(spacing: 10) {
             if let data = activeCompany?.logoData, let img = NSImage(data: data) {
                 Image(nsImage: img)
@@ -469,7 +484,6 @@ struct ContentView: View {
                     Text(activeCompany?.displayName ?? "Fyrirtæki")
                         .font(.title3.weight(.semibold))
                         .lineLimit(1)
-                    Spacer()
                     Image(systemName: "chevron.up.chevron.down")
                         .font(.caption)
                         .foregroundStyle(.secondary)
@@ -477,11 +491,14 @@ struct ContentView: View {
                 .contentShape(Rectangle())
             }
             .menuStyle(.borderlessButton)
+            .menuIndicator(.hidden)            // ⇅ er nóg; kerfið bætti annarri ör við
+            .fixedSize()
+            .help("Skipta á milli fyrirtækja")
         }
-        // Breiðröðin fyllir dálkinn áður en `.barHeader` leggur flöt og
-        // skilrönd undir — annars verður röndin ekki lengri en textinn.
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .barHeader(horizontal: 12, vertical: 8)
+        .padding(.leading, 4)
+        .padding(.trailing, 12)
+        .padding(.vertical, 4)
+        .glassSurface(in: Capsule(), interactive: true, fallback: .clear)
     }
 }
 

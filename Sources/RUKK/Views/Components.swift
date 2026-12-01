@@ -105,4 +105,17 @@ extension View {
             .background(.bar)
             .overlay(alignment: .bottom) { Divider() }
     }
+
+    /// Liquid Glass á macOS 26+ (fljótandi stjórnflötur); á eldri kerfum
+    /// `fallback` í sama formi. Sama útfærsla og í VSKIL.
+    @ViewBuilder
+    func glassSurface<S: Shape>(in shape: S,
+                                interactive: Bool = false,
+                                fallback: Color = Color(nsColor: .underPageBackgroundColor)) -> some View {
+        if #available(macOS 26, *) {
+            glassEffect(interactive ? .regular.interactive() : .regular, in: shape)
+        } else {
+            background(fallback, in: shape)
+        }
+    }
 }
