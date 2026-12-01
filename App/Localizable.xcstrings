@@ -2706,6 +2706,1709 @@
           }
         }
       }
+    },
+    "%lld kvittun sótt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receipts fetched: %lld"
+          }
+        }
+      }
+    },
+    "%lld r. · %lld f.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld inv. · %lld exp."
+          }
+        }
+      }
+    },
+    "(enginn seljandi)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(no vendor)"
+          }
+        }
+      }
+    },
+    "A4": {
+      "extractionState": "manual",
+      "shouldTranslate": false
+    },
+    "Afrit í möppu (valkvætt)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy to folder (optional)"
+          }
+        }
+      }
+    },
+    "Aftengja FELAG…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnect FELAG…"
+          }
+        }
+      }
+    },
+    "Algengir flokkar": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Common categories"
+          }
+        }
+      }
+    },
+    "Aukaupplýsingar": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Additional information"
+          }
+        }
+      }
+    },
+    "Aðgreining": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net VAT"
+          }
+        }
+      }
+    },
+    "BLIZZ skrifar tímafærslur í gagnamöppu („BLIZZ Data“). Veldu hana hér — aðeins í fyrsta skipti.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BLIZZ writes time entries to a data folder (“BLIZZ Data”). Choose it here — only the first time."
+          }
+        }
+      }
+    },
+    "Bankareikningur": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bank account"
+          }
+        }
+      }
+    },
+    "Bill To Book sendir skannið í tölvupósti á þetta netfang. RUKK sækir ólesnar kvittanir reglulega á meðan appið er opið, les þær og stofnar kostnaðarfærslur. Notaðu app-lykilorð / umbóðskóða frá póstþjónustunni — ekki venjulegt innskráningarlykilorð.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bill To Book emails the scan to this address. While the app is open, RUKK regularly fetches unread receipts, reads them and creates expenses. Use an app password from your mail provider — not your normal sign-in password."
+          }
+        }
+      }
+    },
+    "Breyta í reikning": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convert to invoice"
+          }
+        }
+      }
+    },
+    "Bæta við fyrirsögn — skiptir reikningnum í kafla, telur ekki með í upphæðum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a heading — splits the invoice into sections, not counted in totals"
+          }
+        }
+      }
+    },
+    "Bæta öllum við": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add all"
+          }
+        }
+      }
+    },
+    "Búið að yfirfara": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviewed"
+          }
+        }
+      }
+    },
+    "Dagsetning": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        }
+      }
+    },
+    "Droppaðu kvittun hér (PDF, JPG eða PNG)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop a receipt here (PDF, JPG or PNG)"
+          }
+        }
+      }
+    },
+    "Ef viðskiptavinur er þegar til": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the customer already exists"
+          }
+        }
+      }
+    },
+    "Ekkert til að flytja inn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to import"
+          }
+        }
+      }
+    },
+    "Ekkert tilboð valið": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No estimate selected"
+          }
+        }
+      }
+    },
+    "Ekki tókst að kóða yfirlitið.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not encode the summary."
+          }
+        }
+      }
+    },
+    "Ekki tókst að vista skrána.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not save the file."
+          }
+        }
+      }
+    },
+    "Endurlesa": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        }
+      }
+    },
+    "Engar færslur passa við síuna.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No entries match the filter."
+          }
+        }
+      }
+    },
+    "Engin BLIZZ-mappa tengd": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No BLIZZ folder connected"
+          }
+        }
+      }
+    },
+    "Engin mappa — yfirlitið fer eingöngu í FELAG": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No folder — the summary goes to FELAG only"
+          }
+        }
+      }
+    },
+    "Engin ný kvittun": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No new receipts"
+          }
+        }
+      }
+    },
+    "Engin vinnusíða fannst í Excel-skjalinu.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No worksheet found in the Excel file."
+          }
+        }
+      }
+    },
+    "Enginn kostnaður valinn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No expense selected"
+          }
+        }
+      }
+    },
+    "Engir viðskiptavinir fundust í skránni.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No customers found in the file."
+          }
+        }
+      }
+    },
+    "Engir þekktir dálkar fundust. Fyrsta röðin á að innihalda hausa (t.d. Kennitala, Nafn, Netfang).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No known columns found. The first row should contain headers (e.g. Kennitala, Nafn, Netfang)."
+          }
+        }
+      }
+    },
+    "Excel (.xlsx), CSV eða XML — í stað þess að slá inn handvirkt.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excel (.xlsx), CSV or XML — instead of typing them in by hand."
+          }
+        }
+      }
+    },
+    "Excel-skjalið er skemmt eða ólæsilegt.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Excel file is damaged or unreadable."
+          }
+        }
+      }
+    },
+    "FELAG": {
+      "extractionState": "manual",
+      "shouldTranslate": false
+    },
+    "FELAG geymir sameiginlegu fyrirtækjagögnin (nafn, kennitala, VSK-númer, heimilisfang, banki, merki) sem VSKIL, RUKK, BLIZZ og LAUNA deila.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FELAG holds the shared company details (name, national ID, VAT number, address, bank, logo) that VSKIL, RUKK, BLIZZ and LAUNA share."
+          }
+        }
+      }
+    },
+    "Fann ekki _rukk.json í BLIZZ-gagnamöppunni. Kveiktu á gagnamöppu í BLIZZ (Stillingar) og reyndu aftur.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not find _rukk.json in the BLIZZ data folder. Turn on the data folder in BLIZZ (Settings) and try again."
+          }
+        }
+      }
+    },
+    "Fjarlægja línu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove line"
+          }
+        }
+      }
+    },
+    "Fjarlægja mynd": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove image"
+          }
+        }
+      }
+    },
+    "Flokkur": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category"
+          }
+        }
+      }
+    },
+    "Flytja inn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        }
+      }
+    },
+    "Flytja inn viðskiptavini": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import customers"
+          }
+        }
+      }
+    },
+    "Flytja inn viðskiptavini úr skrá…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import customers from a file…"
+          }
+        }
+      }
+    },
+    "Flytja inn viðskiptavini…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Customers…"
+          }
+        }
+      }
+    },
+    "Flytja út VSK-yfirlit (VSKIL)…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export VAT Summary (VSKIL)…"
+          }
+        }
+      }
+    },
+    "Flytja út…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export…"
+          }
+        }
+      }
+    },
+    "Fyrirsögn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heading"
+          }
+        }
+      }
+    },
+    "Fyrirsögn — telur ekki með í upphæðum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heading — not counted in totals"
+          }
+        }
+      }
+    },
+    "Færsla": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entry"
+          }
+        }
+      }
+    },
+    "Færður vegna helgi": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moved because of a weekend or holiday"
+          }
+        }
+      }
+    },
+    "Gat ekki afþjappað Excel-skjalið:": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not decompress the Excel file:"
+          }
+        }
+      }
+    },
+    "Gildir til": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid until"
+          }
+        }
+      }
+    },
+    "Gjalddagi: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due: %@"
+          }
+        }
+      }
+    },
+    "Gátt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port"
+          }
+        }
+      }
+    },
+    "Hluti með 11 % VSK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portion at 11% VAT"
+          }
+        }
+      }
+    },
+    "Hluti með 24 % VSK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portion at 24% VAT"
+          }
+        }
+      }
+    },
+    "Hluti án VSK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portion without VAT"
+          }
+        }
+      }
+    },
+    "Hætta": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Innflutningur mistókst": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import failed"
+          }
+        }
+      }
+    },
+    "Innskattur 11%": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input VAT 11%"
+          }
+        }
+      }
+    },
+    "Innskattur 24%": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input VAT 24%"
+          }
+        }
+      }
+    },
+    "Kostnaður": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses"
+          }
+        }
+      }
+    },
+    "Kostnaður (innkaup)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses (purchases)"
+          }
+        }
+      }
+    },
+    "Kvittun": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receipt"
+          }
+        }
+      }
+    },
+    "Kvittun fylgir": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receipt attached"
+          }
+        }
+      }
+    },
+    "Land": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Country"
+          }
+        }
+      }
+    },
+    "Leggja mánuðinn saman": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapse the month"
+          }
+        }
+      }
+    },
+    "Les _rukk.json aftur úr BLIZZ-gagnamöppunni": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads _rukk.json again from the BLIZZ data folder"
+          }
+        }
+      }
+    },
+    "Lykilorð / umbóðskóði": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password / app password"
+          }
+        }
+      }
+    },
+    "Lykilorð vantar.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password missing."
+          }
+        }
+      }
+    },
+    "Lykilorð vistað í Keychain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password saved in Keychain."
+          }
+        }
+      }
+    },
+    "Lína": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Line"
+          }
+        }
+      }
+    },
+    "Merkið er stjórnað í FELAG.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The logo is managed in FELAG."
+          }
+        }
+      }
+    },
+    "Nota fyrri línu úr eldri reikningum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reuse a line from earlier invoices"
+          }
+        }
+      }
+    },
+    "Notandanafn (netfang)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Username (email address)"
+          }
+        }
+      }
+    },
+    "Nýr kostnaður": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New expense"
+          }
+        }
+      }
+    },
+    "Nýtt tilboð": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New estimate"
+          }
+        }
+      }
+    },
+    "Opna mánuðinn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expand the month"
+          }
+        }
+      }
+    },
+    "PNG, JPEG eða SVG — eða dragðu mynd á reitinn. Birtist efst á hverjum reikningi.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PNG, JPEG or SVG — or drag an image onto the box. Shown at the top of every invoice."
+          }
+        }
+      }
+    },
+    "Prófa tengingu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test connection"
+          }
+        }
+      }
+    },
+    "Prófar…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing…"
+          }
+        }
+      }
+    },
+    "Pósthólf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mailbox"
+          }
+        }
+      }
+    },
+    "Póstnúmer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postal code"
+          }
+        }
+      }
+    },
+    "Póstvakt er ekki stillt — sjá Stillingar → Póstvakt.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail watch is not set up — see Settings → Mail watch."
+          }
+        }
+      }
+    },
+    "Póstvakt virk — athugar sjálfkrafa": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail watch on — checks automatically"
+          }
+        }
+      }
+    },
+    "Póstþjónn (IMAP)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail server (IMAP)"
+          }
+        }
+      }
+    },
+    "RUKK": {
+      "extractionState": "manual",
+      "shouldTranslate": false
+    },
+    "Reikningar (sala)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invoices (sales)"
+          }
+        }
+      }
+    },
+    "Rukkað": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Billed"
+          }
+        }
+      }
+    },
+    "Seljandi": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vendor"
+          }
+        }
+      }
+    },
+    "Semja áminningu í Mail vegna gjaldfallins reiknings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draft a reminder in Mail for an overdue invoice"
+          }
+        }
+      }
+    },
+    "Senda rafræna reikninga": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send e-invoices"
+          }
+        }
+      }
+    },
+    "Senda áminningu": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send reminder"
+          }
+        }
+      }
+    },
+    "Senda áminningu…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Reminder…"
+          }
+        }
+      }
+    },
+    "Senda í VSKIL þegar færslu er yfirfarið": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send to VSKIL when an expense is reviewed"
+          }
+        }
+      }
+    },
+    "Senda í tölvupósti með PDF": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send by email with PDF"
+          }
+        }
+      }
+    },
+    "Sent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent"
+          }
+        }
+      }
+    },
+    "Sjálfgefin athugasemd á reikningum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default note on invoices"
+          }
+        }
+      }
+    },
+    "Sjálfvirkur flutningur": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic export"
+          }
+        }
+      }
+    },
+    "Skjámyndir": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshots"
+          }
+        }
+      }
+    },
+    "Skráin er ekki gilt Excel-skjal.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file is not a valid Excel file."
+          }
+        }
+      }
+    },
+    "Skráin inniheldur engar línur sem RUKK skilur.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file contains no lines that RUKK understands."
+          }
+        }
+      }
+    },
+    "Sleppa þeim sem eru til": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip existing ones"
+          }
+        }
+      }
+    },
+    "Staður": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "City"
+          }
+        }
+      }
+    },
+    "Stilla glugga (1280×800)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size Window (1280×800)"
+          }
+        }
+      }
+    },
+    "Stjórnað í FELAG — auðkenni, heimilisfang, samskipti og merki eru breytt þar og samstillt hingað.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Managed in FELAG — identity, address, contact details and logo are edited there and synced here."
+          }
+        }
+      }
+    },
+    "Sundurliða eftir VSK-þrepum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Split by VAT rate"
+          }
+        }
+      }
+    },
+    "Sæki póst…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fetching mail…"
+          }
+        }
+      }
+    },
+    "Sækja póst": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fetch mail"
+          }
+        }
+      }
+    },
+    "Sækja tíma úr BLIZZ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import time from BLIZZ"
+          }
+        }
+      }
+    },
+    "Sækja ólesnar kvittanir af póstfangi": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fetch unread receipts from the mailbox"
+          }
+        }
+      }
+    },
+    "Sækja úr BLIZZ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import from BLIZZ"
+          }
+        }
+      }
+    },
+    "Taka skjámynd": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take Screenshot"
+          }
+        }
+      }
+    },
+    "Tengiliður": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact person"
+          }
+        }
+      }
+    },
+    "Tenging í lagi ✓": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection OK ✓"
+          }
+        }
+      }
+    },
+    "Tengjast FELAG…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to FELAG…"
+          }
+        }
+      }
+    },
+    "Tengt við FELAG — auðkenni og merki samstillt úr companies.xml.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected to FELAG — identity and logo synced from companies.xml."
+          }
+        }
+      }
+    },
+    "Tilboð": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimates"
+          }
+        }
+      }
+    },
+    "Tímabil %lld hjá Skattinum · %@ – %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Period %lld with Skatturinn · %@ – %@"
+          }
+        }
+      }
+    },
+    "US Letter": {
+      "extractionState": "manual",
+      "shouldTranslate": false
+    },
+    "Uppfæra þá sem eru til": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update existing ones"
+          }
+        }
+      }
+    },
+    "Upphæð með VSK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amount incl. VAT"
+          }
+        }
+      }
+    },
+    "VSK-yfirlit fyrir VSKIL — %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAT summary for VSKIL — %@"
+          }
+        }
+      }
+    },
+    "VSK-yfirlit vistað — opnaðu það í VSKIL („Hlaupa úr RUKK…“).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAT summary saved — open it in VSKIL (“Hlaupa úr RUKK…”)."
+          }
+        }
+      }
+    },
+    "VSKIL uppfært — %@ → %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VSKIL updated — %@ → %@"
+          }
+        }
+      }
+    },
+    "Vakta pósthólf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch mailbox"
+          }
+        }
+      }
+    },
+    "Veldu eða búðu til kostnaðarfærslu.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select or create an expense."
+          }
+        }
+      }
+    },
+    "Veldu eða búðu til tilboð.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select or create an estimate."
+          }
+        }
+      }
+    },
+    "Veldu hvar VSK-yfirlitið skal vera vistað": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose where to save the VAT summary"
+          }
+        }
+      }
+    },
+    "Veldu möppuna sem VSKIL les úr": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the folder VSKIL reads from"
+          }
+        }
+      }
+    },
+    "Veldu tímabil úr listanum.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a period from the list."
+          }
+        }
+      }
+    },
+    "Velja BLIZZ-möppu…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose BLIZZ folder…"
+          }
+        }
+      }
+    },
+    "Velja aðra möppu…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose another folder…"
+          }
+        }
+      }
+    },
+    "Velja möppu…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose folder…"
+          }
+        }
+      }
+    },
+    "Velja skrá…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose file…"
+          }
+        }
+      }
+    },
+    "Verkefni:": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project:"
+          }
+        }
+      }
+    },
+    "Villa: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error: %@"
+          }
+        }
+      }
+    },
+    "Viðskiptanúmer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customer number"
+          }
+        }
+      }
+    },
+    "Viðskiptavinur samþykkti? Tilboðið verður að venjulegum reikningadrögum — raðnúmer fæst við útgáfu.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customer accepted? The estimate becomes a regular draft invoice — it gets a number when issued."
+          }
+        }
+      }
+    },
+    "geymst í Keychain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stored in Keychain"
+          }
+        }
+      }
+    },
+    "hvað var keypt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "what was bought"
+          }
+        }
+      }
+    },
+    "imap.gmail.com": {
+      "extractionState": "manual",
+      "shouldTranslate": false
+    },
+    "kennitala": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "national ID"
+          }
+        }
+      }
+    },
+    "kvittanir@example.is": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "receipts@example.com"
+          }
+        }
+      }
+    },
+    "t.d. Bónus, Olís, Nova": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. Bónus, Olís, Nova"
+          }
+        }
+      }
+    },
+    "t.d. Skrifstofuvörur": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. Office supplies"
+          }
+        }
+      }
+    },
+    "veldu viðskiptavin fyrst": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "choose a customer first"
+          }
+        }
+      }
+    },
+    "Óstutt skráarsnið. Notaðu Excel (.xlsx), CSV eða XML.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported file format. Use Excel (.xlsx), CSV or XML."
+          }
+        }
+      }
+    },
+    "Óúthlutað": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unallocated"
+          }
+        }
+      }
+    },
+    "Öll verkefni": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All projects"
+          }
+        }
+      }
+    },
+    "Öll vinnan í sendingunni er þegar rukkuð.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All work in this batch has already been billed."
+          }
+        }
+      }
+    },
+    "Úr tölvupósti: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From email: %@"
+          }
+        }
+      }
+    },
+    "Útskattur 11%": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output VAT 11%"
+          }
+        }
+      }
+    },
+    "Útskattur 24%": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output VAT 24%"
+          }
+        }
+      }
+    },
+    "Þar af VSK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Of which VAT"
+          }
+        }
+      }
+    },
+    "Þegar þú hakkar „Búið að yfirfara“ á kostnaðarfærslu endurreiknar RUKK VSK-yfirlitið fyrir tímabilið og setur það í FELAG, merkt kennitölu fyrirtækisins. VSKIL sækir það þaðan með „Úr RUKK…“ — hvert fyrirtæki fær aðeins sín eigin yfirlit. Aðeins yfirfarðar færslur fara með. Mappan hér er aðeins aukaafrit.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you tick “Reviewed” on an expense, RUKK recalculates the VAT summary for the period and puts it in FELAG, tagged with the company’s national ID. VSKIL picks it up from there with “Úr RUKK…” — each company gets only its own summaries. Only reviewed expenses are included. The folder here is just an extra copy."
+          }
+        }
+      }
+    },
+    "í skrá": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "in file"
+          }
+        }
+      }
+    },
+    "þegar til": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "already exist"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
