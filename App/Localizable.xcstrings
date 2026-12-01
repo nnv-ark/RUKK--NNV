@@ -639,17 +639,6 @@
         }
       }
     },
-    "Forskoðun": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Preview"
-          }
-        }
-      }
-    },
     "Frá": {
       "extractionState": "manual",
       "localizations": {
@@ -2670,6 +2659,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "this customer"
+          }
+        }
+      }
+    },
+    "Uppsetning spjalds": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pane layout"
+          }
+        }
+      }
+    },
+    "Aðeins form": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Form only"
+          }
+        }
+      }
+    },
+    "Form og forsýn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Form and preview"
+          }
+        }
+      }
+    },
+    "Sýna forsýn reikningsins við hlið formsins": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the invoice preview beside the form"
           }
         }
       }
