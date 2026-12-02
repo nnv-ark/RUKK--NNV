@@ -4409,6 +4409,17 @@
           }
         }
       }
+    },
+    "Skipta á milli fyrirtækja": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch between companies"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
