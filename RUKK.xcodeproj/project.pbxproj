@@ -31,6 +31,7 @@
 		3000000000000000000000BC /* BatchExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000000000000000000000BC /* BatchExporter.swift */; };
 		3000000000000000000000C2 /* VskSummaryExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000000000000000000000C2 /* VskSummaryExporter.swift */; };
 		300000000000000000000111 /* VskilAutoExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000111 /* VskilAutoExport.swift */; };
+		B0B0B0B0B0B0B0B0B0B0B002 /* ReikningayfirlitExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B0B0B0B0B0B0B0B0B0B001 /* ReikningayfirlitExporter.swift */; };
 		3000000000000000000000E1 /* SubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000000000000000000000E1 /* SubscriptionStore.swift */; };
 		3000000000000000000000E2 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000000000000000000000E2 /* PaywallView.swift */; };
 		3000000000000000000000BA /* CustomerDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2000000000000000000000BA /* CustomerDetailView.swift */; };
@@ -94,6 +95,7 @@
 		2000000000000000000000BC /* BatchExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatchExporter.swift; sourceTree = "<group>"; };
 		2000000000000000000000C2 /* VskSummaryExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VskSummaryExporter.swift; sourceTree = "<group>"; };
 		200000000000000000000111 /* VskilAutoExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VskilAutoExport.swift; sourceTree = "<group>"; };
+		B0B0B0B0B0B0B0B0B0B0B001 /* ReikningayfirlitExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReikningayfirlitExporter.swift; sourceTree = "<group>"; };
 		2000000000000000000000E1 /* SubscriptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionStore.swift; sourceTree = "<group>"; };
 		2000000000000000000000E2 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		2000000000000000000000BA /* CustomerDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerDetailView.swift; sourceTree = "<group>"; };
@@ -295,6 +297,7 @@
 				2000000000000000000000BC /* BatchExporter.swift */,
 				2000000000000000000000C2 /* VskSummaryExporter.swift */,
 				200000000000000000000111 /* VskilAutoExport.swift */,
+				B0B0B0B0B0B0B0B0B0B0B001 /* ReikningayfirlitExporter.swift */,
 			);
 			path = Export;
 			sourceTree = "<group>";
@@ -414,6 +417,7 @@
 				3000000000000000000000BC /* BatchExporter.swift in Sources */,
 				3000000000000000000000C2 /* VskSummaryExporter.swift in Sources */,
 				300000000000000000000111 /* VskilAutoExport.swift in Sources */,
+				B0B0B0B0B0B0B0B0B0B0B002 /* ReikningayfirlitExporter.swift in Sources */,
 				3000000000000000000000BA /* CustomerDetailView.swift in Sources */,
 				3000000000000000000000BB /* DashboardView.swift in Sources */,
 				3000000000000000000000B5 /* IcelandicTemplate.swift in Sources */,
@@ -633,7 +637,7 @@
 			repositoryURL = "https://github.com/nnv-ark/FyrirtaekiKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.0;
+				minimumVersion = 1.2.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

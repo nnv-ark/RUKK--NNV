@@ -20,6 +20,7 @@ samtölum. Skilgreiningar eingöngu — útfærslan býr í kóðanum.
 | **VSK-þrep** | — | 0 %, 11 % eða 24 %. Reiknað á hverja línu, ekki á reikninginn í heild. |
 | **VSK-tímabil** | `timabil` | Tveggja mánaða tímabil virðisaukaskattsskila. |
 | **VSK-yfirlit** | `VskSummaryExporter` | JSON-samantekt eins VSK-tímabils (útgefnir reikningar og kostnaður) sem VSKIL les. |
+| **Reikningayfirlit** | `ReikningayfirlitExporter` | JSON-listi allra útgefinna reikninga og kreditreikninga fyrirtækis sem BORK les (`_bork-reikningar-<kt>.json` í Sameign); skrifaður sjálfkrafa þegar gögn eru vistuð. |
 | **Stöðugt auðkenni** | `vskilAudkenni` | Auðkenni raðar í VSK-yfirliti; aldrei breytt eftir að það er gefið. |
 | **Sameign** | `Sameign` (FyrirtaekiKit) | Sameiginleg mappa FELAG-forritanna; þar liggja fyrirtækjaskráin og VSK-yfirlit, merkt kennitölu. |
 | **FELAG-skrá** | `companies.xml` | Fyrirtækjaskráin. FELAG er eini ritill auðkennis; RUKK les og samræmir eftir kennitölu. |
@@ -47,6 +48,7 @@ föstum; nýir strengir fylgja þeim.
 | Búið að yfirfara | Reviewed |
 | Póstvakt | Mail watch |
 | VSK-yfirlit | VAT summary |
+| Reikningayfirlit | Invoice list |
 | Útskattur / Innskattur | Output VAT / Input VAT |
 | Kennitala | National ID |
 | Rafrænn reikningur | E-invoice |

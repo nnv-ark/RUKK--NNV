@@ -138,6 +138,7 @@ struct ContentView: View {
                                    activeID: UserDefaults.standard.string(forKey: "activeCompanyID") ?? "")
             }
         }
+        .borkAutoExport()
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
             // FELAG hefur kannski breytt companies.xml meðan forritið beið.
             felag.endurhlaða()
