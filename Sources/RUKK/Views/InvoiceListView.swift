@@ -127,39 +127,7 @@ struct InvoiceListView: View {
     }
 
     private func duplicate(_ src: Invoice) {
-        let s = company
-        let copy = Invoice(number: src.isEstimate ? "" : Invoice.formattedNumber(prefix: s.invoiceNumberPrefix, s.nextInvoiceNumber),
-                           currencyCode: src.currencyCode,
-                           taxRate: src.taxRate)
-        copy.issuer = src.issuer ?? s
-        copy.recipient = src.recipient
-        copy.note = src.note
-        copy.templateName = src.templateName
-        copy.discountAmount = src.discountAmount
-        copy.isTaxInclusive = src.isTaxInclusive
-        copy.paymentTermDays = src.paymentTermDays
-        if src.isEstimate {
-            // Afrit tilboðs: nýtt T-númer og nýr 30 daga gildistími.
-            copy.isEstimate = true
-            copy.estimateNumber = Invoice.formattedNumber(prefix: s.invoiceNumberPrefix + "T", s.nextEstimateNumber)
-            s.nextEstimateNumber += 1
-            copy.finalDueDate = Calendar.current.date(byAdding: .day, value: 30, to: copy.issueDate)
-        } else if let term = copy.paymentTermDays {
-            copy.dueDate = Calendar.current.date(byAdding: .day, value: term, to: copy.issueDate)
-        }
-        context.insert(copy)
-        for item in src.orderedItems {
-            let li = LineItem(description: item.itemDescription,
-                              quantity: item.quantity,
-                              unitPrice: item.unitPrice,
-                              taxRate: item.taxRate,
-                              order: item.order)
-            li.invoice = copy
-            copy.lineItems.append(li)
-            context.insert(li)
-        }
-        if !src.isEstimate { s.nextInvoiceNumber += 1 }
-        selection = copy
+        selection = Invoice.makeCopy(of: src, in: context, company: company)
     }
 }
 

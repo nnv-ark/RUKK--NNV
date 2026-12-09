@@ -214,6 +214,42 @@ final class Invoice {
         return credit
     }
 
+    /// Afrit reiknings eða tilboðs. Afrit reiknings verður drög ÁN raðnúmers — númer fæst
+    /// fyrst við útgáfu (issue()), svo eytt afrit brennir ekki númeri. Afrit tilboðs fær
+    /// nýtt T-númer og nýjan 30 daga gildistíma.
+    @MainActor
+    static func makeCopy(of src: Invoice, in context: ModelContext, company: AppSettings) -> Invoice {
+        let copy = Invoice(number: "", currencyCode: src.currencyCode, taxRate: src.taxRate)
+        copy.issuer = src.issuer ?? company
+        copy.recipient = src.recipient
+        copy.note = src.note
+        copy.templateName = src.templateName
+        copy.discountAmount = src.discountAmount
+        copy.isTaxInclusive = src.isTaxInclusive
+        copy.paymentTermDays = src.paymentTermDays
+        if src.isEstimate {
+            copy.isEstimate = true
+            copy.estimateNumber = Invoice.formattedNumber(prefix: company.invoiceNumberPrefix + "T",
+                                                          company.nextEstimateNumber)
+            company.nextEstimateNumber += 1
+            copy.finalDueDate = Calendar.current.date(byAdding: .day, value: 30, to: copy.issueDate)
+        } else if let term = copy.paymentTermDays {
+            copy.dueDate = Calendar.current.date(byAdding: .day, value: term, to: copy.issueDate)
+        }
+        context.insert(copy)
+        for item in src.orderedItems {
+            let li = LineItem(description: item.itemDescription,
+                              quantity: item.quantity,
+                              unitPrice: item.unitPrice,
+                              taxRate: item.taxRate,
+                              order: item.order)
+            li.invoice = copy
+            copy.lineItems.append(li)
+            context.insert(li)
+        }
+        return copy
+    }
+
     /// Býr til tilboð (ekki lagalegan reikningur): fær eigið T-númer strax og 30 daga
     /// gildistíma (finalDueDate, „Gildir til“). Verður að reikningi með convertToInvoice().
     /// Tilboð brenna ekki raðnúmerum og hafa engin gatalaus-númeraskilyrði.
